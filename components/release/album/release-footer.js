@@ -29,7 +29,7 @@ export default function ReleaseFooter({ title, slug, footer_string }) {
 	const localizedFooter = getLocalizedFooter(footer_string);
 
 	return (
-		<footer className="container mx-auto mt-16 mb-8 px-2 flex flex-wrap text-current/60 text-sm justify-between align-middle items-end">
+		<footer className="container mx-auto mt-16 mb-8 px-2 flex flex-wrap text-current/60 text-sm justify-between align-middle items-end whitespace-pre-line">
 			<div>
 				<Link href={'/releases/' + slug}>
 					{getLocalizedTitle(title)}
