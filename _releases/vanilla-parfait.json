@@ -66,7 +66,7 @@
 				"",
 				"• Programmed & Produced by YOKAI (KodamaSounds)",
 				"• Mixed by Volumetrique (KodamaSounds)",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Powerful Look [容貌魁偉]",
 				"• Source: Muramasa: The Demon Blade [朧村正]",
@@ -90,7 +90,7 @@
 				"• Arranger: Hector J. Pacheco",
 				"",
 				"• Programmed, Produced & Mixed by Hector J. Pacheco",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Drakenhold's Theme [ドラケンガルドのテーマ], Drakenhold Stage [ドラケンガルドステージ], Drakenhold Battle [ドラケンガルドバトル]",
 				"• Source: UNICORN OVERLORD",
@@ -118,7 +118,7 @@
 				"• Arranger: sut_son",
 				"",
 				"• Programmed, Produced & Mixed by sut_son",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: -(LEUCINE)-, -(LYSINE)-",
 				"• Source: 13 Sentinels: Aegis Rim [十三機兵防衛圏]",
@@ -145,7 +145,7 @@
 				"• Arranger: fusoxide (Technomarina)",
 				"",
 				"• Programmed, Produced & Mixed by fusoxide (Technomarina)",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Other Building Theme (Unused)",
 				"• Source: Fantasy Earth Zero",
@@ -171,7 +171,7 @@
 				"• Arranger: Yozu C (bethefool. / Hyperaxis Collective), Raphtalix (KodamaSounds / Hyperaxis Collective)",
 				"",
 				"• Programmed, Produced & Mixed by Yozu C (bethefool. / Hyperaxis Collective), Raphtalix (KodamaSounds / Hyperaxis Collective)",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Deep Mountains, Dark Valleys [深山幽谷]",
 				"• Source: Muramasa: The Demon Blade [朧村正]",
@@ -198,7 +198,7 @@
 				"• Accordion, Hammered Dulcimer & Tin Whistle by Justin Thornburgh",
 				"",
 				"• Programmed, Produced & Mixed by Justin Thornburgh",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: ODIN SPHERE's Theme",
 				"• Source: Odin Sphere [オーディンスフィア]",
@@ -224,7 +224,7 @@
 				"• Mellotron: Monochrome",
 				"",
 				"• Programmed, Produced & Mixed by Hector J. Pacheco",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Battlefield 'the Dark Place' [戦場「暗闇」]",
 				"• Source: UNICORN OVERLORD [ユニコーンオーバーロード]",
@@ -272,11 +272,11 @@
 			"title": "POWERFUL FEELING",
 			"artist": "sincx",
 			"description": [
-				"• Original Composer: Azusa Chiba",
+				"• Original Composer: Azusa Chiba [千葉梓]",
 				"• Arranger: sincx (Resonant Union)",
 				"",
 				"• Programmed, Produced & Mixed by sincx (Resonant Union)",
-				"• Mastering Engineer: malicent (Cursed Monastery / Sigillum Azoetia)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
 				"",
 				"• Original Track: Powerful Look [容貌魁偉]",
 				"• Source: Muramasa: The Demon Blade [朧村正]",
@@ -324,8 +324,92 @@
 	"youtube_id": "PQscjwThQdg",
 	"credits": {
 		"1": {
-			"role": "",
-			"id": ""
+			"role": "Arranger & Performer",
+			"id": "Milkychan"
+		},
+		"2": {
+			"role": "Arranger & Performer",
+			"id": "YOKAI"
+		},
+		"3": {
+			"role": "Arranger",
+			"id": "hecchimself"
+		},
+		"4": {
+			"role": "Arranger",
+			"id": "sut_son"
+		},
+		"5": {
+			"role": "Arranger",
+			"id": "fusoxide"
+		},
+		"6": {
+			"role": "Arranger",
+			"id": "Yozu C"
+		},
+		"7": {
+			"role": "Arranger",
+			"id": "Raphtalix"
+		},
+		"8": {
+			"role": "Arranger & Performer",
+			"id": "Justin Thornburgh"
+		},
+		"9": {
+			"role": "Arranger",
+			"id": "sincx"
+		},
+		"10": {
+			"role": "Arranger, Audio Crossfade, Supervisor & Planner",
+			"id": "Fivda"
+		},
+		"11": {
+			"role": "Performer (M08)",
+			"id": "Monochrome"
+		},
+		"12": {
+			"role": "Mixing Engineer (M02)",
+			"id": "Volumetrique"
+		},
+		"13": {
+			"role": "Original Composer",
+			"id": "Hitoshi Sakimoto"
+		},
+		"14": {
+			"role": "Original Composer",
+			"id": "Azusa Chiba"
+		},
+		"15": {
+			"role": "Original Composer",
+			"id": "Yoshimi Kudo"
+		},
+		"16": {
+			"role": "Original Composer",
+			"id": "Mitsuhiro Kaneda"
+		},
+		"17": {
+			"role": "Original Composer",
+			"id": "Manabu Namiki"
+		},
+		"18": {
+			"role": "Mastering Engineer",
+			"id": "R-Man"
+		},
+		"19": {
+			"role": "Illustration, Design & Logo Designer",
+			"id": "shonocondo"
+		},
+		"20": {
+			"role": "Japanese Translator",
+			"id": "Yanis"
+		},
+		"21": {
+			"role": "Crossfade Video",
+			"id": "RummySM"
+		},
+		"22": {
+			"role": "Web",
+			"id": "Doggibelle"
 		}
 	},
 	"footer": {

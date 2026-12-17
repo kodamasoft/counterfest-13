@@ -4446,6 +4446,92 @@
 			"vgmdb": "https://vgmdb.net/artist/84984"
 		}
 	},
+	"hecchimself": {
+		"name": "hecchimself",
+		"links": {
+			"twitter": "https://twitter.com/hecchimself",
+			"bluesky": "https://bsky.app/profile/hecchimself.bsky.social",
+			"bandcamp": "https://hecc.bandcamp.com/",
+			"youtube": "https://youtube.com/@hecchimself?si=17BauOtOJoEeTyft",
+			"soundcloud": "https://soundcloud.com/heccpach",
+			"website": "https://linktr.ee/hecchimself",
+			"vgmdb": "https://vgmdb.net/artist/86304"
+		}
+	},
+	"sut_son": {
+		"name": "sut_son",
+		"links": {
+			"bandcamp": "https://sutson.bandcamp.com/track/the-chase-vgm-episode-700-intro",
+			"vgmdb": "https://vgmdb.net/artist/86306"
+		}
+	},
+	"sincx": {
+		"name": "sincx",
+		"links": {
+			"twitter": "https://x.com/sincx__",
+			"bluesky": "https://bsky.app/profile/sincx.music",
+			"bandcamp": "https://sincx.bandcamp.com/",
+			"youtube": "https://youtube.com/@sincx",
+			"soundcloud": "https://soundcloud.com/sinc-x",
+			"apple": "https://music.apple.com/artist/sincx/1614033201",
+			"spotify": "https://open.spotify.com/artist/1WueNjosXNEcJFUDzR8H9W",
+			"website": "https://linktr.ee/sincx",
+			"vgmdb": "https://vgmdb.net/artist/57782"
+		}
+	},
+	"Hitoshi Sakimoto": {
+		"name": {
+			"en": "Hitoshi Sakimoto",
+			"jp": "崎元仁"
+		},
+		"links": {
+			"twitter": "https://x.com/HitoshiSakimoto",
+			"vgmdb": "https://vgmdb.net/artist/112"
+		}
+	},
+	"Azusa Chiba": {
+		"name": {
+			"en": "Azusa Chiba",
+			"jp": "千葉梓"
+		},
+		"links": {
+			"twitter": "https://x.com/AzusaChiva",
+			"vgmdb": "https://vgmdb.net/artist/1827"
+		}
+	},
+	"Yoshimi Kudo": {
+		"name": {
+			"en": "Yoshimi Kudo",
+			"jp": "工藤吉三"
+		},
+		"links": {
+			"twitter": "https://x.com/yoshimikudo",
+			"youtube": "https://www.youtube.com/channel/UCbVv6qsAnKxCi4dAhHgwjkQ",
+			"vgmdb": "https://vgmdb.net/artist/1824"
+		}
+	},
+	"Mitsuhiro Kaneda": {
+		"name": {
+			"en": "Mitsuhiro Kaneda",
+			"jp": "金田充弘"
+		},
+		"links": {
+			"twitter": "https://x.com/pyoyoy",
+			"vgmdb": "https://vgmdb.net/artist/620"
+		}
+	},
+	"Manabu Namiki": {
+		"name": {
+			"en": "Manabu Namiki",
+			"jp": "並木學"
+		},
+		"links": {
+			"twitter": "https://x.com/manabunamiki",
+			"soundcloud": "https://soundcloud.com/manabn",
+			"website": "https://note.com/manabn",
+			"vgmdb": "https://vgmdb.net/artist/63394"
+		}
+	},
 	"SampleEN": {
 		"name": "SampleEN",
 		"links": {
