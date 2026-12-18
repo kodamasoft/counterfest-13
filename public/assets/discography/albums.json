@@ -75,5 +75,16 @@
         "vgmdb": "https://vgmdb.net/album/153027",
         "bandcamp": "https://counterfestrecords.bandcamp.com/album/counterfest-heroes-01",
         "fullAlbum": "https://www.youtube.com/watch?v=UQTo2Q-nupo"
+    },
+    "vanilla-parfait": {
+        "id": "CFRC-0004",
+        "releaseDate": "2026-12-26T17:00:00+0200",
+        "name": "Vanilla Parfait -a Vanillaware tribute album-",
+        "cover": "/assets/discography/covers/CFRC-0004.png",
+        "coverColor": "#94766a",
+        "website": "/releases/vanilla-parfait",
+        "vgmdb": "https://vgmdb.net/album/137953",
+        "bandcamp": "https://counterfestrecords.bandcamp.com/album/vanilla-parfait-a-vanillaware-tribute-album",
+        "fullAlbum": "https://www.youtube.com/watch?v=UQTo2Q-nupo"
     }
 }
