@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 @import './counterfest-heroes.css';
 
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;900&display=swap');
+
 @plugin '@tailwindcss/typography';
 @plugin '@headlessui/tailwindcss';
 
@@ -99,4 +101,8 @@ html {
 
 .kodama_btn--lg [astro-icon], .kodama_btn--lg svg {
     @apply h-6 w-6;
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
 }
