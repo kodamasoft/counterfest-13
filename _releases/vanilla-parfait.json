@@ -11,10 +11,10 @@
 		"text_color": "f2dab6",
 		"panel_color": "94766a",
 		"image": "/assets/discography/backgrounds/CFRC-0004.png",
-		"image_size": "width",
-		"image_position": "bottom",
 		"bottom_space": "32.3vw",
-		"panel_text_color": "ffffff"
+		"panel_text_color": "ffffff",
+		"image_size": "width",
+		"image_position": "bottom"
 	},
 	"circle": {
 		"name": "COUNTERFEST RECORDS",
@@ -321,7 +321,7 @@
 			]
 		}
 	},
-	"youtube_id": "PQscjwThQdg",
+	"youtube_id": "mlUZEDeGhl8",
 	"credits": {
 		"1": {
 			"role": "Arranger & Performer",
@@ -424,6 +424,6 @@
 		"image": "/assets/discography/headers/CFRC-0004.png",
 		"blur": 0,
 		"fade": false,
-		"brightness": 0.85
+		"brightness": 0.9
 	}
 }
