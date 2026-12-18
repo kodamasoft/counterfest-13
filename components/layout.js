@@ -13,8 +13,6 @@ const noto = Noto_Sans_JP({
 	preload: false, // disables build-time fetching
 });
 
-console.log(layoutStyles.main + ' ' + noto.className + ' min-h-screen')
-
 export default function Layout({ children }) {
 	return (
 		<div className={layoutStyles.main_container}>
