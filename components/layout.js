@@ -8,9 +8,7 @@ import { Noto_Sans_JP } from 'next/font/google';
 const noto = Noto_Sans_JP({
 	subsets: ['latin'],
 	weight: ['400', '900'],
-	variable: '--font-noto',
-	fallback: ['system-ui', 'arial'],
-	preload: false, // disables build-time fetching
+	variable: '--font-noto'
 });
 
 export default function Layout({ children }) {
