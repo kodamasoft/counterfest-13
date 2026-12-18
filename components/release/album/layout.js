@@ -4,7 +4,7 @@ import useTranslation from 'next-translate/useTranslation';
 
 import { getTheme } from './themes';
 
-import localFont from 'next/font/local';
+import { Noto_Sans_JP } from 'next/font/google';
 
 const noto = Noto_Sans_JP({
 	subsets: ['latin'],

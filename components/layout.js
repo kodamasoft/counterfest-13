@@ -3,7 +3,7 @@ import Meta from '../components/meta';
 
 import layoutStyles from './layout.module.css';
 
-import localFont from 'next/font/local';
+import { Noto_Sans_JP } from 'next/font/google';
 
 const noto = Noto_Sans_JP({
 	subsets: ['latin'],
