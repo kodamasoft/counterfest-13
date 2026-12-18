@@ -9,7 +9,7 @@ export default function ReleaseNav({ extraLogo, ...props }) {
 			<header className="container mx-auto px-4">
 				<div className="flex justify-between items-center">
 					<div className="flex items-center gap-4">
-						<Link href="/">
+						<Link href="/" class="pt-4">
 							<Image
 								src="/assets/Logo_Orange_Transparent.png"
 								width={100}
