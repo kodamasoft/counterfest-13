@@ -4,16 +4,11 @@ import useTranslation from 'next-translate/useTranslation';
 
 import { getTheme } from './themes';
 
-import localFont from "next/font/local";
+import localFont from 'next/font/local';
 
 const notoSansJP = localFont({
-  src: "./../../../public/assets/fonts/NotoSansJP-Regular.ttf",
-  fallback: [
-    "Noto Sans JP",
-    "Yu Gothic",
-    "Meiryo",
-    "sans-serif",
-  ],
+	src: './../../../public/assets/fonts/NotoSansJP-Regular.ttf',
+	fallback: ['Noto Sans JP', 'Yu Gothic', 'Meiryo', 'sans-serif'],
 });
 
 export default function ReleaseLayout({ release }) {
