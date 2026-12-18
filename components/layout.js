@@ -6,7 +6,7 @@ import layoutStyles from './layout.module.css';
 import localFont from 'next/font/local';
 
 const notoSansJP = localFont({
-	src: './../../../public/assets/fonts/NotoSansJP-Regular.ttf',
+	src: './../public/assets/fonts/NotoSansJP-Regular.ttf',
 	fallback: ['Noto Sans JP', 'Yu Gothic', 'Meiryo', 'sans-serif'],
 });
 
