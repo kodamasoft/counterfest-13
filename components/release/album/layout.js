@@ -4,12 +4,16 @@ import useTranslation from 'next-translate/useTranslation';
 
 import { getTheme } from './themes';
 
-import { Noto_Sans_JP } from 'next/font/google';
+import localFont from "next/font/local";
 
-const noto = Noto_Sans_JP({
-	subsets: ['latin'],
-	weight: ['400', '900'],
-	variable: '--font-noto',
+const notoSansJP = localFont({
+  src: "./../../../public/assets/fonts/NotoSansJP-Regular.ttf",
+  fallback: [
+    "Noto Sans JP",
+    "Yu Gothic",
+    "Meiryo",
+    "sans-serif",
+  ],
 });
 
 export default function ReleaseLayout({ release }) {
