@@ -11,6 +11,7 @@ const noto = Noto_Sans_JP({
 	weight: ['400', '900'],
 	variable: '--font-noto',
 	preload: false, // disables build-time fetching
+	fallback: ['Arial', 'sans-serif'],
 });
 
 export default function ReleaseLayout({ release }) {
