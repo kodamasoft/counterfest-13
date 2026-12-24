@@ -7,26 +7,24 @@ const PHYSICAL_STORE_NAMES = [
 	'Bandcamp (Physical)',
 ];
 
-function StoreButton({ storeItem }) {
-	return (
-		<Link
-			key={storeItem[0]}
-			href={storeItem[1].link}
-			className="inline-block text-center text-lg rounded border-2 py-3 px-8 m-1 transition text-[color:var(--release-color)] border-[color:var(--release-color)] hover:text-white hover:bg-[color:var(--release-color)]"
-		>
-			{storeItem[1].name}
-		</Link>
-	);
+// A store's own `physical` flag wins; otherwise it is sorted by name.
+function isPhysical(store) {
+	return store.physical ?? PHYSICAL_STORE_NAMES.includes(store.name);
 }
 
-export default function ReleaseCallToAction({ store }) {
-	const entries = Object.entries(store);
-	const physical = entries.filter((s) =>
-		PHYSICAL_STORE_NAMES.includes(s[1].name)
-	);
-	const digital = entries.filter(
-		(s) => !PHYSICAL_STORE_NAMES.includes(s[1].name)
-	);
+const BUTTON_STYLES = {
+	outline:
+		'text-[color:var(--release-color)] border-[color:var(--release-color)] hover:text-white hover:bg-[color:var(--release-color)]',
+	filled: 'text-white bg-[color:var(--release-color)] border-[color:var(--release-color)] hover:opacity-80',
+};
+
+export default function ReleaseCallToAction({ store, buttonStyle }) {
+	const stores = Object.entries(store);
+	const groups = [
+		['PHYSICAL', stores.filter(([, item]) => isPhysical(item))],
+		['DIGITAL', stores.filter(([, item]) => !isPhysical(item))],
+	];
+	const buttonClass = BUTTON_STYLES[buttonStyle] || BUTTON_STYLES.outline;
 
 	return (
 		<section className="bg-current/5 mt-16 py-8">
@@ -35,33 +33,24 @@ export default function ReleaseCallToAction({ store }) {
 			</h2>
 
 			<div className="text-center">
-				{physical.length > 0 && (
-					<>
-						<span className="text-2xl block font-bold p-2">
-							PHYSICAL
-						</span>
-						{physical.map((storeItem) => (
-							<StoreButton
-								key={storeItem[0]}
-								storeItem={storeItem}
-							/>
-						))}
-					</>
-				)}
-				{digital.length > 0 && (
-					<>
-						{physical.length > 0 && (
-							<span className="text-2xl font-bold block p-2">
-								DIGITAL
-							</span>
-						)}
-						{digital.map((storeItem) => (
-							<StoreButton
-								key={storeItem[0]}
-								storeItem={storeItem}
-							/>
-						))}
-					</>
+				{groups.map(
+					([label, items]) =>
+						items.length > 0 && (
+							<div key={label}>
+								<span className="text-2xl block font-bold p-2">
+									{label}
+								</span>
+								{items.map(([key, item]) => (
+									<Link
+										key={key}
+										href={item.link}
+										className={`inline-block text-center text-lg rounded border-2 py-3 px-8 m-1 transition ${buttonClass}`}
+									>
+										{item.name}
+									</Link>
+								))}
+							</div>
+						)
 				)}
 			</div>
 		</section>

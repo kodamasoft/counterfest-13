@@ -6,6 +6,8 @@
 	"cover": "/assets/discography/covers/CFRC-0001.png",
 	"title": "SpeedSTARS -a Ridge Racer tribute album-",
 	"header": {
+		"blur": 25,
+		"brightness": 0.5,
 		"image": "/assets/discography/headers/CFRC-0001.png"
 	},
 	"background": {

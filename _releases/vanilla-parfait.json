@@ -1,0 +1,432 @@
+{
+	"slug": "vanilla-parfait",
+	"theme": "",
+	"logo": "/assets/discography/logos/CFRC-0004.png",
+	"color": "ffe8e8",
+	"soundcloud_track_id": "2458357638",
+	"cover": "/assets/discography/covers/CFRC-0004.png",
+	"title": "Vanilla Parfait -a Vanillaware tribute album-",
+	"background": {
+		"color": "734d3f",
+		"text_color": "f2dab6",
+		"panel_color": "94766a",
+		"image": "/assets/discography/backgrounds/CFRC-0004.png",
+		"bottom_space": "30vw",
+		"panel_text_color": "ffffff",
+		"image_size": "width",
+		"image_position": "bottom"
+	},
+	"circle": {
+		"name": "COUNTERFEST RECORDS",
+		"link": "https://counterfest.kodamasoft.net"
+	},
+	"specification": "Vanillaware Arrange/Remix Album",
+	"release_date": "December 26th, 2026",
+	"catalog": "CFRC-0003",
+	"price": "Free / Name Your Price",
+	"store": {
+		"bandcamp": {
+			"name": "Bandcamp",
+			"link": "https://counterfestrecords.bandcamp.com/album/counterfest-heroes-01"
+		}
+	},
+	"tracklist": {
+		"01": {
+			"title": "Brat Overflow -Reverb-",
+			"artist": "Milkychan",
+			"description": [
+				"• Original Composer: Hitoshi Sakimoto [崎元仁]",
+				"• Arranger: Milkychan (Norowareta Night)",
+				"• Vocals: Milkychan (Norowareta Night) & Teto Kasane [重音テト]",
+				"",
+				"• Programmed, Produced, Mixed & Mastered by Milkychan (Norowareta Night)",
+				"",
+				"• Original Track: Brat Overflow",
+				"• Source: 13 Sentinels: Aegis Rim [十三機兵防衛圏]",
+				"",
+				"• Used Software: FL Studio",
+				"",
+				"• About this track: 13 Sentinels is a very special game that I highly recommend to anyone who likes unorthodox storytelling and pretty art. That being said, anything else would be a spoiler. Perhaps I can convince you with this arrangement of the title screen theme! When I first heard the original, I knew that good things were ahead. I also invited Kasane Teto for this one, she raided my fridge afterwards, but I feel like our voices work well together and it added that feeling of chanting together which was missing when singing alone. Now, you should grab the game and see for yourself, what are you waiting for? P.s. No, there really are no lyrics.",
+				"",
+				"BPM: 145",
+				"Time Signatures: 4/4",
+				"Key: N/A",
+				"Genre: Milkycore",
+				"",
+				"https://milkychan.bandcamp.com"
+			]
+		},
+		"02": {
+			"title": "Anxious Spirit",
+			"artist": "YOKAI",
+			"description": [
+				"• Original Composer: Azusa Chiba [千葉梓]",
+				"• Arranger: YOKAI (KodamaSounds)",
+				"• Electric Guitar & Acoustic Guitar: YOKAI (KodamaSounds)",
+				"",
+				"• Programmed & Produced by YOKAI (KodamaSounds)",
+				"• Mixed by Volumetrique (KodamaSounds)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Powerful Look [容貌魁偉]",
+				"• Source: Muramasa: The Demon Blade [朧村正]",
+				"",
+				"• Used Software: Cubase 5, Cubase 11",
+				"• Used VSTs & Samples: RA, DSK asian dream, EZ drummer, EZ bass, orchestral",
+				"",
+				"BPM: 165",
+				"Time Signatures: 3/4",
+				"Key: A",
+				"Genre: Metal",
+				"",
+				"https://yokaiproducer.bandcamp.com"
+			]
+		},
+		"03": {
+			"title": "Drakenhold -Dance of the Dragonlands-",
+			"artist": "hecchimself",
+			"description": [
+				"• Original Composer: Yoshimi Kudo [工藤吉三]",
+				"• Arranger: Hector J. Pacheco",
+				"",
+				"• Programmed, Produced & Mixed by Hector J. Pacheco",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Drakenhold's Theme [ドラケンガルドのテーマ], Drakenhold Stage [ドラケンガルドステージ], Drakenhold Battle [ドラケンガルドバトル]",
+				"• Source: UNICORN OVERLORD",
+				"",
+				"• Used Software: Logic Pro",
+				"• Used VSTs & Samples: NativeInstruments: FM8, Kontakt Factory, LoFi Glow, Addictive Keys, Apple: Alchemy, Jam Pack Voices, Studio Brass",
+				"",
+				"• About this track: An arrangement of a handful of tracks related to the Drakenhold region in Unicorn Overlord.  Inspired by the production style of Ryota Kozuka and field themes from the Xenoblade franchise. Contains original phrases that build off existing motifs to deliver a \"Field BGM-like\" structure",
+				"",
+				"BPM: 91",
+				"Time Signatures: 6/8",
+				"Key: D minor (key change to Fm at 3:01)",
+				"Genre: Downtempo",
+				"",
+				"https://hecc.bandcamp.com/",
+				"",
+				""
+			]
+		},
+		"04": {
+			"title": "-(LEU-LYS)-",
+			"artist": "sut_son",
+			"description": [
+				"• Original Composer: Yoshimi Kudo [工藤吉三], Mitsuhiro Kaneda [金田充弘]",
+				"• Arranger: sut_son",
+				"",
+				"• Programmed, Produced & Mixed by sut_son",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: -(LEUCINE)-, -(LYSINE)-",
+				"• Source: 13 Sentinels: Aegis Rim [十三機兵防衛圏]",
+				"",
+				"• Used Software: FL Studio 2025",
+				"",
+				"• Used VSTs & Samples: Zebra2, FLEX, 3x Osc, SoundFont Player, Kontakt 8 (Session Strings)",
+				"",
+				"• About this track: \"Better put on a show for Yuki-chan...\" I played 13 Sentinels a few months ago after it was recommended to me, and absolutely loved it. I had heard a lot of its music beforehand, but listening to it in context made it hit so much harder, especially during the Destruction sections. Although my personal favourite is -(PHENYLALANINE)-, I decided to make an arrangement featuring two tracks which I feel don't receive enough appreciation: -(LEUCINE)- and -(LYSINE)-. I aimed to retain the feeling of energetic desperation evoked by -(LEUCINE)- during the first half of the track, followed by a reduction in intensity to prepare for the transition into -(LYSINE)-. The remainder of the song then builds to a rendition of the excellently emotional and uplifting concluding melody of -(LYSINE)-, bringing the medley to a close. The title of the track derives from the dipeptide Leu-Lys, formed by the combination of leucine and lysine. This was then stylised to match the way the essential amino acids are depicted on the official soundtrack. I had a blast making this and I'm really excited to be able to share my interpretation of these phenomenal pieces!",
+				"",
+				"BPM: 148 (0:00~2:27) - 148->132 (2:27~2:41) - 132 (2:41~4:08) - 132->72 (4:08~4:26) - 72 (4:26~4:33)",
+				"Time Signatures: 4/4",
+				"Key: F minor",
+				"Genre: Trance",
+				"",
+				"https://sutson.bandcamp.com/"
+			]
+		},
+		"05": {
+			"title": "earthShop",
+			"artist": "fusoxide",
+			"description": [
+				"• Original Composer: Manabu Namiki [並木學]",
+				"• Arranger: fusoxide (Technomarina)",
+				"",
+				"• Programmed, Produced & Mixed by fusoxide (Technomarina)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Other Building Theme (Unused)",
+				"• Source: Fantasy Earth Zero",
+				"",
+				"• Used Software: Cubase",
+				"• Used VSTs & Samples: Serum, HALion, Omnisphere, Vital, Kontakt, TAL-Drum, Battery",
+				"",
+				"• About this track: I started this arrange back in 2024, thinking it would be interesting to represent Vanillaware's first game, the MMORPG Fantasy Earth Zero, which had notoriously troubled development and maintenance years. This is Manabu Namiki's only track in the game and it wasn't even used. Much like both the game and this album, this track also took a while to form into shape. I went for a 2-step style; initially it was going to have a more upbeat and energetic sound but I just didn't feel satisfied, so I decided to go for a more mellow sound reminiscent of eShop music. Also turned out sounding like something from Technomarina's bucolic systems album. Overall I'm pretty pleased with the final result!",
+				"",
+				"BPM: 125",
+				"Time Signatures: 4/4",
+				"Key: A major",
+				"Genre: 2-Step",
+				"",
+				"https://fusoxide.bandcamp.com"
+			]
+		},
+		"06": {
+			"title": "Beyond the Clouds",
+			"artist": "Yozu C & Raphtalix",
+			"description": [
+				"• Original Composer: Azusa Chiba [千葉梓] (Basiscape)",
+				"• Arranger: Yozu C (bethefool. / Hyperaxis Collective), Raphtalix (KodamaSounds / Hyperaxis Collective)",
+				"",
+				"• Programmed, Produced & Mixed by Yozu C (bethefool. / Hyperaxis Collective), Raphtalix (KodamaSounds / Hyperaxis Collective)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Deep Mountains, Dark Valleys [深山幽谷]",
+				"• Source: Muramasa: The Demon Blade [朧村正]",
+				"",
+				"• Used Software: Ableton Live 11 & FL Studio 21",
+				"",
+				"• About this track: From the string to the drums, to the bass, to the trance",
+				"",
+				"BPM: 172",
+				"Time Signatures: 4/4",
+				"Key: B Minor",
+				"Genre: Drum & Bass, Hypertrance",
+				"",
+				"https://twitter.com/Raphtalix",
+				"https://twitter.com/YozuC_Tunes"
+			]
+		},
+		"07": {
+			"title": "ODIN SPHERE's Theme",
+			"artist": "Justin Thornburgh",
+			"description": [
+				"• Original Composer: Hitoshi Sakimoto [﨑元仁]",
+				"• Arranger: Justin Thornburgh",
+				"• Accordion, Hammered Dulcimer & Tin Whistle by Justin Thornburgh",
+				"",
+				"• Programmed, Produced & Mixed by Justin Thornburgh",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: ODIN SPHERE's Theme",
+				"• Source: Odin Sphere [オーディンスフィア]",
+				"",
+				"• Used Software: Reaper",
+				"",
+				"• About this track: I've always loved this theme so I'm glad I had the opportunity to arrange it with this fun set of instruments.",
+				"",
+				"BPM: 204",
+				"Time Signatures: 3/4",
+				"Key: N/A",
+				"Genre: N/A",
+				"",
+				"https://justinthornburgh.bandcamp.com/"
+			]
+		},
+		"08": {
+			"title": "The Dark Place ~Beaches of Fevrith Mix~",
+			"artist": "hecchimself",
+			"description": [
+				"• Original Composer: Yoshimi Kudo [工藤吉三]",
+				"• Arranger: Hector J. Pacheco",
+				"• Mellotron: Monochrome",
+				"",
+				"• Programmed, Produced & Mixed by Hector J. Pacheco",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Battlefield 'the Dark Place' [戦場「暗闇」]",
+				"• Source: UNICORN OVERLORD [ユニコーンオーバーロード]",
+				"",
+				"• Used Software: Logic Pro",
+				"• Used VSTs & Samples: KORG Trinity, Kontakt Factory, Addictive Drums, Apple Alchemy, Apple Loops",
+				"",
+				"• About this track: Tropical house arrangement of Battlefield 'The Dark Place' from Unicorn Overlord. Inspired by the works of Yuzo Koshiro for the Streets of Rage series. As someone who deeply respects Vanillaware's portfolio and is endlessly inspired by the folks at Basiscape, I am thankful for the opportunity of working on this project, with two tracks paying tribute to my favorite Vanillaware game.",
+				"",
+				"BPM: 116",
+				"Time Signatures: 4/4",
+				"Key: N/A",
+				"Genre: Tropical House",
+				"",
+				"https://hecc.bandcamp.com/"
+			]
+		},
+		"09": {
+			"title": "A Moment to Savour",
+			"artist": "sut_son",
+			"description": [
+				"• Original Composer: Hitoshi Sakimoto [崎元仁]",
+				"• Arranger: sut_son",
+				"",
+				"• Programmed, Produced & Mixed by sut_son",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: A Moment of Rest [休息のひととき]",
+				"• Source: Dragon's Crown [ドラゴンズクラウン]",
+				"",
+				"• Used Software: FL Studio 2025",
+				"• Used VSTs & Samples: 3x Osc, SoundFont Player, Magical 8bit Plug 2",
+				"",
+				"• About this track: Being pretty unfamiliar with Dragon's Crown, both in terms of the game and its music, I initially found getting started on this arrangement quite challenging. After listening through the soundtrack, \"A Moment of Rest\" was the track that stood out to me the most. This was likely due to the various similarities I noticed between it and \"Eruyt Village\", one of my favourite songs from Final Fantasy XII, also composed by Hitoshi Sakimoto. My original idea was to completely flip the mood of the original track, making it feel energetic rather than sombre. However, as I experimented with different things, I found that I really valued the dark yet serene atmosphere it evoked, especially in the first half, so I tried not to stray too far from that. I felt using chiptune instrumentation would make for an interesting interpretation of the piece, particularly helping to convey the more vibrant sound of the latter half, as well as making the first section feel quite airy and emotional.",
+				"",
+				"BPM: 110",
+				"Time Signatures: 3/4",
+				"Key: Eb minor",
+				"Genre: Chiptune",
+				"",
+				"https://sutson.bandcamp.com/"
+			]
+		},
+		"10": {
+			"title": "POWERFUL FEELING",
+			"artist": "sincx",
+			"description": [
+				"• Original Composer: Azusa Chiba [千葉梓]",
+				"• Arranger: sincx (Resonant Union)",
+				"",
+				"• Programmed, Produced & Mixed by sincx (Resonant Union)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Powerful Look [容貌魁偉]",
+				"• Source: Muramasa: The Demon Blade [朧村正]",
+				"",
+				"• Used Software: OpenMPT",
+				"• Used VSTs & Samples: Vital, Xpand!2, Zebra2, KORG MonoPoly, KORG TRITON, AIR Electric, chipsynth OPS7, Ventus Winds Shakuhachi",
+				"",
+				"• About this track: I have no idea why this was the style that popped into my head for this song but I'm very pleased with how it turned out. Have wanted to arrange an Azusa Chiba song for ages so I'm glad I finally got to do one for this project!",
+				"",
+				"BPM: 180",
+				"Time Signatures: mostly 3/4, except 1:28-2:00 is 3-measure groups of 4/4, and there are a couple fills/etc that break the 3/4 but i'm too lazy to figure out exactly what each one is",
+				"Key: N/A",
+				"Genre: N/A",
+				"",
+				"https://sincx.bandcamp.com/"
+			]
+		},
+		"11": {
+			"title": "Tranquil Debate",
+			"artist": "Fivda",
+			"description": [
+				"• Original Composer: Mitsuhiro Kaneda [金田充弘]",
+				"• Arranger: Fivda (COUNTERFEST RECORDS)",
+				"",
+				"• Programmed, Produced & Mixed by Fivda (COUNTERFEST RECORDS)",
+				"• Mastering Engineer: R-Man (Resonant Union)",
+				"",
+				"• Original Track: Heated Debate",
+				"• Source: 13 Sentinels: Aegis Rim [十三機兵防衛圏]",
+				"",
+				"• Used Software: Reaper",
+				"• Used VSTs & Samples: Splice INSTRUMENT, Analog Lab V, TAL Reverb, kHs Suite",
+				"",
+				"• About this track: At this point my gimmick's just to wrap something up at the very possible last minute. I hope this won't become a bad habit. Initially, I would have loved to make a super awesome and intense hard trance arrange of -(PHENYLALANINE)- named -(SERTRALINE)- because ahah funnie! But yeah, as always - lack of technical skills, overperfectionism, lack of time... this wasn't going to happen despite Vanilla Parfait being in the works for more than two years. I really hope this little album will find its niche, in the same way that Vanillaware games of their own are already pretty niche. 13 Sentinels and Muramasa are fantastic games which I hope everyone will try, and I hope this can make people curious about some more niche games developped by them in the past too.",
+				"",
+				"BPM: 106",
+				"Time Signatures: 4/4",
+				"Key: G minor",
+				"Genre: Ambient",
+				"",
+				"https://fivda.bandcamp.com "
+			]
+		}
+	},
+	"youtube_id": "txwBoYvo2rQ",
+	"credits": {
+		"1": {
+			"role": "Arranger & Performer",
+			"id": "Milkychan"
+		},
+		"2": {
+			"role": "Arranger & Performer",
+			"id": "YOKAI"
+		},
+		"3": {
+			"role": "Arranger",
+			"id": "hecchimself"
+		},
+		"4": {
+			"role": "Arranger",
+			"id": "sut_son"
+		},
+		"5": {
+			"role": "Arranger",
+			"id": "fusoxide"
+		},
+		"6": {
+			"role": "Arranger",
+			"id": "Yozu C"
+		},
+		"7": {
+			"role": "Arranger",
+			"id": "Raphtalix"
+		},
+		"8": {
+			"role": "Arranger & Performer",
+			"id": "Justin Thornburgh"
+		},
+		"9": {
+			"role": "Arranger",
+			"id": "sincx"
+		},
+		"10": {
+			"role": "Arranger, Audio Crossfade, Supervisor & Planner",
+			"id": "Fivda"
+		},
+		"11": {
+			"role": "Performer (M08)",
+			"id": "Monochrome"
+		},
+		"12": {
+			"role": "Mixing Engineer (M02)",
+			"id": "Volumetrique"
+		},
+		"13": {
+			"role": "Original Composer",
+			"id": "Hitoshi Sakimoto"
+		},
+		"14": {
+			"role": "Original Composer",
+			"id": "Azusa Chiba"
+		},
+		"15": {
+			"role": "Original Composer",
+			"id": "Yoshimi Kudo"
+		},
+		"16": {
+			"role": "Original Composer",
+			"id": "Mitsuhiro Kaneda"
+		},
+		"17": {
+			"role": "Original Composer",
+			"id": "Manabu Namiki"
+		},
+		"18": {
+			"role": "Mastering Engineer",
+			"id": "R-Man"
+		},
+		"19": {
+			"role": "Illustration, Design & Logo Designer",
+			"id": "shonocondo"
+		},
+		"20": {
+			"role": "Japanese Translator",
+			"id": "Yanis"
+		},
+		"21": {
+			"role": "Crossfade Video",
+			"id": "RummySM"
+		},
+		"22": {
+			"role": "Web",
+			"id": "Doggibelle"
+		}
+	},
+	"footer": {
+		"en": "All original compositions and characters respective of VANILLAWARE\n13 Sentinels: Aegis Rim © VANILLAWARE & ATLUS CO., LTD.\nMuramasa: The Demon Blade © VANILLAWARE & Marvelous Entertainment Inc.\nUNICORN OVERLORD © VANILLAWARE  & ATLUS CO., LTD.\nFantasy Earth Zero © Puraguru, SoftGear & SQUARE ENIX CO., LTD.\nOdin Sphere © VANILLAWARE & ATLUS CO., LTD.\nDragon's Crown © VANILLAWARE & ATLUS CO., LTD.",
+		"jp": "All original compositions and characters respective of ヴァニラウェア有限会社\n十三機兵防衛圏 © ヴァニラウェア有限会社 & 株式会社アトラス \n朧村正 © ヴァニラウェア有限会社 & 株式会社マーベラスエンターテイメント\nユニコーンオーバーロード ©  ヴァニラウェア有限会社 & 株式会社アトラス \nファンタジーアースゼロ © Puraguru, SoftGear &  株式会社スクウェア・エニックス\nオーディンスフィア © ヴァニラウェア有限会社 & 株式会社アトラス\nドラゴンズクラウン © ヴァニラウェア有限会社 & 株式会社アトラス"
+	},
+	"description": {
+		"en": "\"Vanilla Parfait” is a variant of our “tribute album” series, where the featured tracks are all centered around Vanillaware developed video games. This franchise encompasses a lot of different video games, and if you’re a veteran player, there’s a huge chance you might find one of your favorite games ever in their past productions. From GrimGrimoire to 13 Sentinels: Aegis Rim, while going through Muramasa, Odin Sphere and many others, Vanillaware games have been targeting a loveable niche of players for two decades now. The audiovisual quality of their craftsmanship, mixed with the variety of their unique expertise have marked them down as some of the best japanese game studios of all time. Most soundtracks of their games being produced by Basiscape, with a wide range of composers, we’re looking at dozens of hours of exquisite music to pick out from, in an insanely varied scope of styles and genres to love.",
+		"jp": "『Vanilla Parfait』は、ヴァニラウェアが開発したゲームを中心とした『tribute album』シリーズの一つのアルバムです。このフランチャイズは様々なゲームを含めて、ベテランプレイヤーであれば、作品リストの中に好きなゲームが見つかる可能性が高いと思います。グリムグリモアから十三機兵防衛圏まで：『朧村正』、『オーディンスフィア』などを経て、ヴァニラウェアのゲームは20年もの間、愛しいニッチなプレイヤーを狙ってきた。ヴァニラウェアの巧みのオーディオビジュアル質は、そのユニークなノウハウの多様性と相まって、日本のゲームスタジオの中でも最高峰に位置づけられる。 ヴァニラウェアのゲームのサウンドトラックのほとんどはBasiscapeによって制作され、幅広い作曲家たちが参加している。何十時間もの極上の様々なスタイルやジャンルの音楽から選ぶことができる。\n"
+	},
+	"header": {
+		"image": "/assets/discography/headers/CFRC-0004.png",
+		"blur": 0,
+		"fade": false,
+		"brightness": 0.9
+	},
+	"layout": {
+		"youtube_position": "before_tracklist"
+	}
+}
